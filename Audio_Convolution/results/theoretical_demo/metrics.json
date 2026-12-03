@@ -1,0 +1,31 @@
+{
+  "A": {
+    "fs": 16000,
+    "requested_tau_s": 0.008746355685131196,
+    "D": 140,
+    "implemented_tau_s": 0.00875,
+    "a": 0.5,
+    "N": 21600,
+    "M": 141,
+    "full_length": 21740,
+    "max_abs_error": 0.0,
+    "playback_gain": 1.0
+  },
+  "B": {
+    "fs": 16000,
+    "requested_tau_s": 0.15,
+    "D": 2400,
+    "implemented_tau_s": 0.15,
+    "a": 0.5,
+    "N": 21600,
+    "M": 2401,
+    "full_length": 24000,
+    "max_abs_error": 0.0,
+    "playback_gain": 1.0
+  },
+  "geometry_A": {
+    "c": 343.0,
+    "Ld": 2.0,
+    "Lr": 5.0
+  }
+}
