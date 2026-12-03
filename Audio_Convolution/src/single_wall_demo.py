@@ -38,25 +38,26 @@ def simulate(x, fs, tau, a, folder, title):
                     ("output_convolution", convolved)):
         wavfile.write(folder / (name+".wav"), fs, np.rint(v*gain*32767).astype(np.int16))
     fig, axes = plt.subplots(3, 1, figsize=(9, 5.8), sharex=True, constrained_layout=True)
-    fig.suptitle(title + "  ·  合成短音")
+    fig.suptitle(title + "  ·  合成短音演示")
     for ax, v, label, color in zip(axes, (direct, reflected, summed),
             ("直达分量", "反射分量", "合成输出"), (BLUE, ORANGE, TEAL)):
         series(ax, v, fs, label, color)
         ax.set_ylim(-max(abs(summed).max(), abs(x).max())*1.15, max(abs(summed).max(), abs(x).max())*1.15)
-    axes[-1].set_xlabel("相对时间 / s")
+    axes[-1].set_xlabel("信号时间 / s（输入序列起点为 0）")
     save(fig, folder/"waveforms", True)
     fig, ax = plt.subplots(figsize=(8, 3), constrained_layout=True)
     where = np.flatnonzero(h)
     ax.stem(where*1000/fs, h[where])
-    ax.set(xlabel="相对时间 / ms", ylabel="离散冲激权重", title=title,
+    ax.set(xlabel="相对延迟 / ms（直达声到达为 0）", ylabel="离散冲激权重", title=title + "  ·  合成短音演示所用 IR",
            xlim=(-max(1, tau*130), max(1, tau*1150)))
     save(fig, folder/"ir", True)
     fig, axes = plt.subplots(2, 1, figsize=(9, 4.8), sharex=True, constrained_layout=True)
+    fig.suptitle(title + "  ·  合成短音演示：两种算法对照")
     axes[0].plot(np.arange(len(summed))/fs, summed, label="延迟叠加")
     axes[0].plot(np.arange(len(summed))/fs, convolved, "--", label="直接卷积")
     axes[0].legend()
     series(axes[1], error, fs, "逐点差值", TEAL)
-    axes[1].set_xlabel("相对时间 / s")
+    axes[1].set_xlabel("信号时间 / s（输入序列起点为 0）")
     save(fig, folder/"comparison")
     return dict(fs=fs, requested_tau_s=tau, D=delay, implemented_tau_s=delay/fs,
                 a=a, N=len(x), M=len(h), full_length=len(summed),

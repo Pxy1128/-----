@@ -8,7 +8,7 @@ mag=np.abs(1+.5*np.exp(-2j*np.pi*f*tau))
 fig,ax=plt.subplots(figsize=(8.4,3.3),constrained_layout=True)
 ax.plot(f,mag)
 ax.axhline(1,color="#999999",ls=":")
-ax.set(xlabel="频率 / Hz",ylabel="幅度增益",title="实验 A 的双路径频率响应  ·  延迟 8.75 ms")
+ax.set(xlabel="频率 / Hz",ylabel="幅度增益",title="合成短音演示 A 所用单墙模型  ·  理论频响，延迟 8.75 ms")
 for i,(name,val) in enumerate([("同相增强",1.5),("反相减弱",.5)]):
     freq=(1+.5*i)/tau
     ax.scatter(freq,val,color=ORANGE)

@@ -45,7 +45,7 @@ def tail():
     h[[30,72,115,160,211]] = [1,-.55,.42,.27,-.22]
     mask = t > .077
     h[mask] = np.random.default_rng(123).normal(size=mask.sum())*.105*np.exp(-(t[mask]-.077)/.083)
-    return t, h
+    return t - t[30], h  # Delay axis relative to the direct arrival.
 
 
 def main():
@@ -63,7 +63,7 @@ def main():
     ax.text(1.05,.5, "反射声 · 权重 a",color=ORANGE)
     ax.axhline(0,color="#666666",lw=1)
     ax.set(xlim=(-.2,1.7),ylim=(-.04,1.24),xticks=[0,1],xticklabels=["0",r"$\tau$"],
-           yticks=[],xlabel="相对时间",title="单墙连续时间冲激响应  ·  箭头表示面积权重")
+           yticks=[],xlabel="相对延迟（直达声到达为 0）",title="单墙连续时间冲激响应  ·  箭头表示面积权重")
     save(fig, OUT/"03_impulses",True)
     fs=16000
     x=synthetic_input(fs)
@@ -71,11 +71,11 @@ def main():
     u=np.pad(x,(0,d))
     v=np.pad(.5*x,(d,0))
     fig,axes=plt.subplots(3,1,figsize=(9,5.4),sharex=True,constrained_layout=True)
-    fig.suptitle("用合成短音演示语音的延迟叠加  ·  课堂夸大延迟 150 ms")
+    fig.suptitle("合成短音演示 · 延迟副本逐点叠加  ·  课堂夸大延迟 150 ms")
     for ax,z,label,color in zip(axes,(u,v,u+v),("原始输入","延迟衰减副本","逐点相加"),(BLUE,ORANGE,TEAL)):
         series(ax,z,fs,label,color)
         ax.set_ylim(-.5,.5)
-    axes[-1].set_xlabel("相对时间 / s")
+    axes[-1].set_xlabel("信号时间 / s（输入序列起点为 0）")
     save(fig, OUT/"04_copies",True)
     rows=np.array([[1,.5,0,0],[0,2,1,0],[0,0,-1,-.5]])
     fig,axes=plt.subplots(4,1,figsize=(8,6.3),sharex=True,constrained_layout=True)
@@ -92,23 +92,31 @@ def main():
         ax.stem(times,amps)
         ax.set(xlim=(-4,55),title=title,xlabel="相对时间 / ms",ylim=(-.7,1.2))
     axes[2].plot(t*1000,h,lw=.7)
-    axes[2].set(title="③ 房间响应形态示意",xlabel="时间 / ms",ylim=(-.7,1.2))
+    axes[2].set(title="③ 房间响应形态示意",xlabel="相对时间 / ms",ylim=(-.7,1.2))
     axes[0].set_ylabel("相对幅度或冲激权重")
-    fig.suptitle("从离散路径到密集反射  ·  理论示意")
+    fig.suptitle("从离散路径到密集反射  ·  理论示意，直达声到达为 0 ms")
     save(fig,OUT/"06_multipath",True)
     fig,ax=plt.subplots(figsize=(9,3.4),constrained_layout=True)
     ax.plot(t*1000,h,color=BLUE,lw=1)
-    ax.axvspan(18,76,color=ORANGE,alpha=.10)
-    ax.axvspan(76,400,color=TEAL,alpha=.09)
-    for xx,yy,ss in [(10,1.04,"直达声"),(49,.72,"早期反射"),(215,.46,"后期密集反射与衰减尾部")]:
+    ax.axvspan(8,66,color=ORANGE,alpha=.10)
+    ax.axvspan(66,t[-1]*1000,color=TEAL,alpha=.09)
+    for xx,yy,ss in [(0,1.04,"直达声"),(39,.72,"早期反射"),(215,.46,"后期密集反射与衰减尾部")]:
         ax.text(xx,yy,ss,ha="center")
-    ax.set(ylim=(-.7,1.28),xlabel="时间 / ms",ylabel="相对幅度",title="房间 IR 的典型组成  ·  理论示意，非本组实测")
+    ax.set(ylim=(-.7,1.28),xlabel="相对延迟 / ms（直达声到达为 0）",ylabel="相对幅度",title="房间 IR 的典型组成  ·  理论示意，非本组实测")
     save(fig,OUT/"07_room_ir",True)
     fig,ax=canvas("四个空间使用同一段干声")
-    for x0,y0,label in [(1.55,3,"教室／楼道拍手"),(5,3,"选取单次拍手\n近似 IR"),(1.55,1.65,"两组公开 IR"),(5,1.65,"选声道、统一采样率\n对齐与保留尾部"),(8.5,1.65,"与同一干声卷积"),(8.5,.35,"试听与波形"),(5,.35,"时频域数值验证")]:
-        node(ax,x0,y0,label)
-    for p,q in [((2.75,3),(3.9,3)),((5,2.52),(5,2.14)),((2.56,1.65),(3.35,1.65)),((6.6,1.65),(7.26,1.65)),((8.5,1.25),(8.5,.76)),((7.5,.35),(6.38,.35))]:
-        arrow(ax,p,q)
+    node(ax, 1.2, 3.15, "教室、楼道\n单拍截取")
+    node(ax, 1.2, 1.8, "礼拜堂、隧道\n公开 IR")
+    node(ax, 3.85, 2.45, "四组空间响应\n" + r"$h_i[n]$（预处理后）")
+    node(ax, 3.85, .68, "统一输入语音\n" + r"$x[n]$")
+    node(ax, 6.22, 1.58, "线性卷积\n" + r"$x*h_i$")
+    node(ax, 8.62, 1.58, "空间输出\n" + r"$y_i[n]$")
+    for start,end in [((2.05,3.1),(2.9,2.7)),((2.05,1.85),(2.9,2.23)),
+                      ((4.85,2.4),(5.67,1.83)),((4.65,.78),(5.67,1.34)),
+                      ((6.85,1.58),(7.94,1.58))]:
+        arrow(ax,start,end)
+    ax.text(6.22,.40,"直接法与 FFT 核对",ha="center",color=TEAL)
+    ax.text(8.62,.85,"试听 · 波形 · 句尾",ha="center",color=BLUE)
     save(fig,OUT/"08_workflow",True)
 
 
