@@ -1,0 +1,1451 @@
+[
+  {
+    "scene": "地下车库",
+    "source": "实践/地下车库拍手.m4a",
+    "sha256": "51a2e65f235ef2999d65ecf14084e1bd0f83248dd7a7f25d3621270ec0f61cea",
+    "rate": 48000,
+    "channels": 2,
+    "frames": 398272,
+    "duration_s": 8.297333333333333,
+    "analysis_channel": "R",
+    "wav_format": "stereo float32 PCM, unity gain",
+    "qc": [
+      {
+        "peak_dbfs": 0.3,
+        "over_fs": 1,
+        "near_fs": 1,
+        "pre_dbfs": -61.92,
+        "post_dbfs": -69.69
+      },
+      {
+        "peak_dbfs": -2.97,
+        "over_fs": 0,
+        "near_fs": 0,
+        "pre_dbfs": -62.17,
+        "post_dbfs": -69.45
+      }
+    ],
+    "clips": [
+      {
+        "id": 1,
+        "wav": "地下车库/clap1.wav",
+        "start_s": 0.958,
+        "end_s": 3.382,
+        "onset_s": 0.988,
+        "direct_peak_s": 1.001,
+        "pre_dbfs": -66.4,
+        "direct_rms_dbfs": -14.09,
+        "headroom_to_floor_db": 52.31,
+        "visible_range_db": 46.31,
+        "quiet_ms": 1420,
+        "reflections": [
+          {
+            "window_ms": [
+              10,
+              23
+            ],
+            "delay_ms": 16,
+            "a_rms": 0.577,
+            "above_floor_db": 47.53,
+            "delay_span_ms": [
+              16,
+              18
+            ],
+            "a_span": [
+              0.283,
+              0.577
+            ]
+          },
+          {
+            "window_ms": [
+              75,
+              93
+            ],
+            "delay_ms": 75,
+            "a_rms": 0.223,
+            "above_floor_db": 39.28,
+            "delay_span_ms": [
+              75,
+              87
+            ],
+            "a_span": [
+              0.127,
+              0.227
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "wav": "地下车库/clap2.wav",
+        "start_s": 3.452,
+        "end_s": 6.047,
+        "onset_s": 3.482,
+        "direct_peak_s": 3.497,
+        "pre_dbfs": -61.88,
+        "direct_rms_dbfs": -10.51,
+        "headroom_to_floor_db": 51.37,
+        "visible_range_db": 45.37,
+        "quiet_ms": 980,
+        "reflections": [
+          {
+            "window_ms": [
+              10,
+              23
+            ],
+            "delay_ms": 14,
+            "a_rms": 0.371,
+            "above_floor_db": 42.76,
+            "delay_span_ms": [
+              13,
+              16
+            ],
+            "a_span": [
+              0.239,
+              0.371
+            ]
+          },
+          {
+            "window_ms": [
+              75,
+              93
+            ],
+            "delay_ms": 81,
+            "a_rms": 0.132,
+            "above_floor_db": 33.77,
+            "delay_span_ms": [
+              79,
+              81
+            ],
+            "a_span": [
+              0.088,
+              0.132
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "wav": "地下车库/clap3.wav",
+        "start_s": 6.117,
+        "end_s": 8.297,
+        "onset_s": 6.147,
+        "direct_peak_s": 6.16,
+        "pre_dbfs": -62.04,
+        "direct_rms_dbfs": -12.79,
+        "headroom_to_floor_db": 49.25,
+        "visible_range_db": 43.25,
+        "quiet_ms": 740,
+        "reflections": [
+          {
+            "window_ms": [
+              10,
+              23
+            ],
+            "delay_ms": 16,
+            "a_rms": 0.323,
+            "above_floor_db": 39.42,
+            "delay_span_ms": [
+              16,
+              18
+            ],
+            "a_span": [
+              0.234,
+              0.364
+            ]
+          },
+          {
+            "window_ms": [
+              75,
+              93
+            ],
+            "delay_ms": 77,
+            "a_rms": 0.116,
+            "above_floor_db": 30.56,
+            "delay_span_ms": [
+              77,
+              86
+            ],
+            "a_span": [
+              0.116,
+              0.164
+            ]
+          }
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "ids": [
+          1,
+          2
+        ],
+        "envelope_r": 0.907
+      },
+      {
+        "ids": [
+          1,
+          3
+        ],
+        "envelope_r": 0.936
+      },
+      {
+        "ids": [
+          2,
+          3
+        ],
+        "envelope_r": 0.944
+      }
+    ]
+  },
+  {
+    "scene": "地下车库电梯间",
+    "source": "实践/地下车库电梯间拍手.m4a",
+    "sha256": "e0a534cc1780661d4fa853abb81e733613259a08eb27bfff471494138b74553a",
+    "rate": 48000,
+    "channels": 2,
+    "frames": 447424,
+    "duration_s": 9.321333333333333,
+    "analysis_channel": "L",
+    "wav_format": "stereo float32 PCM, unity gain",
+    "qc": [
+      {
+        "peak_dbfs": -0.19,
+        "over_fs": 0,
+        "near_fs": 0,
+        "pre_dbfs": -54.85,
+        "post_dbfs": -58.04
+      },
+      {
+        "peak_dbfs": -2.91,
+        "over_fs": 0,
+        "near_fs": 0,
+        "pre_dbfs": -55.92,
+        "post_dbfs": -56.97
+      }
+    ],
+    "clips": [
+      {
+        "id": 1,
+        "wav": "地下车库电梯间/clap1.wav",
+        "start_s": 1,
+        "end_s": 3.641,
+        "onset_s": 1.03,
+        "direct_peak_s": 1.038,
+        "pre_dbfs": -53.46,
+        "direct_rms_dbfs": -7.86,
+        "headroom_to_floor_db": 45.61,
+        "visible_range_db": 39.61,
+        "quiet_ms": 1020,
+        "reflections": [
+          {
+            "window_ms": [
+              8,
+              20
+            ],
+            "delay_ms": 13,
+            "a_rms": 0.381,
+            "above_floor_db": 37.22,
+            "delay_span_ms": [
+              7,
+              13
+            ],
+            "a_span": [
+              0.368,
+              0.812
+            ]
+          },
+          {
+            "window_ms": [
+              68,
+              87
+            ],
+            "delay_ms": 77,
+            "a_rms": 0.278,
+            "above_floor_db": 34.5,
+            "delay_span_ms": [
+              75,
+              85
+            ],
+            "a_span": [
+              0.237,
+              0.368
+            ]
+          },
+          {
+            "window_ms": [
+              145,
+              165
+            ],
+            "delay_ms": 159,
+            "a_rms": 0.18,
+            "above_floor_db": 30.72,
+            "delay_span_ms": [
+              158,
+              161
+            ],
+            "a_span": [
+              0.161,
+              0.31
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "wav": "地下车库电梯间/clap2.wav",
+        "start_s": 3.711,
+        "end_s": 6.467,
+        "onset_s": 3.741,
+        "direct_peak_s": 3.75,
+        "pre_dbfs": -59.08,
+        "direct_rms_dbfs": -6.3,
+        "headroom_to_floor_db": 52.78,
+        "visible_range_db": 46.78,
+        "quiet_ms": 1280,
+        "reflections": [
+          {
+            "window_ms": [
+              8,
+              20
+            ],
+            "delay_ms": 12,
+            "a_rms": 0.268,
+            "above_floor_db": 41.33,
+            "delay_span_ms": [
+              8,
+              12
+            ],
+            "a_span": [
+              0.268,
+              0.642
+            ]
+          },
+          {
+            "window_ms": [
+              68,
+              87
+            ],
+            "delay_ms": 77,
+            "a_rms": 0.18,
+            "above_floor_db": 37.89,
+            "delay_span_ms": [
+              72,
+              87
+            ],
+            "a_span": [
+              0.18,
+              0.284
+            ]
+          },
+          {
+            "window_ms": [
+              145,
+              165
+            ],
+            "delay_ms": 161,
+            "a_rms": 0.164,
+            "above_floor_db": 37.1,
+            "delay_span_ms": [
+              157,
+              161
+            ],
+            "a_span": [
+              0.164,
+              0.258
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "wav": "地下车库电梯间/clap3.wav",
+        "start_s": 6.537,
+        "end_s": 9.321,
+        "onset_s": 6.567,
+        "direct_peak_s": 6.579,
+        "pre_dbfs": -58.26,
+        "direct_rms_dbfs": -8.11,
+        "headroom_to_floor_db": 50.16,
+        "visible_range_db": 44.16,
+        "quiet_ms": 1160,
+        "reflections": [
+          {
+            "window_ms": [
+              8,
+              20
+            ],
+            "delay_ms": 13,
+            "a_rms": 0.263,
+            "above_floor_db": 38.54,
+            "delay_span_ms": [
+              13,
+              14
+            ],
+            "a_span": [
+              0.21,
+              0.328
+            ]
+          },
+          {
+            "window_ms": [
+              68,
+              87
+            ],
+            "delay_ms": 80,
+            "a_rms": 0.195,
+            "above_floor_db": 35.96,
+            "delay_span_ms": [
+              78,
+              81
+            ],
+            "a_span": [
+              0.189,
+              0.241
+            ]
+          },
+          {
+            "window_ms": [
+              145,
+              165
+            ],
+            "delay_ms": 157,
+            "a_rms": 0.253,
+            "above_floor_db": 38.23,
+            "delay_span_ms": [
+              154,
+              159
+            ],
+            "a_span": [
+              0.205,
+              0.292
+            ]
+          }
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "ids": [
+          1,
+          2
+        ],
+        "envelope_r": 0.976
+      },
+      {
+        "ids": [
+          1,
+          3
+        ],
+        "envelope_r": 0.896
+      },
+      {
+        "ids": [
+          2,
+          3
+        ],
+        "envelope_r": 0.913
+      }
+    ]
+  },
+  {
+    "scene": "室外单面墙",
+    "source": "实践/室外单面墙拍手.m4a",
+    "sha256": "545c80db54db586611d0a48510d87a0dbe96e8622cac459683f70b493a5dd4c6",
+    "rate": 48000,
+    "channels": 2,
+    "frames": 339968,
+    "duration_s": 7.082666666666666,
+    "analysis_channel": "L",
+    "wav_format": "stereo float32 PCM, unity gain",
+    "qc": [
+      {
+        "peak_dbfs": -4.15,
+        "over_fs": 0,
+        "near_fs": 0,
+        "pre_dbfs": -48.79,
+        "post_dbfs": -52.61
+      },
+      {
+        "peak_dbfs": -1.64,
+        "over_fs": 0,
+        "near_fs": 0,
+        "pre_dbfs": -49.68,
+        "post_dbfs": -53.45
+      }
+    ],
+    "clips": [
+      {
+        "id": 1,
+        "wav": "室外单面墙/clap1.wav",
+        "start_s": 1.266,
+        "end_s": 3.024,
+        "onset_s": 1.296,
+        "direct_peak_s": 1.297,
+        "pre_dbfs": -48.76,
+        "direct_rms_dbfs": -13.65,
+        "headroom_to_floor_db": 35.11,
+        "visible_range_db": 29.11,
+        "quiet_ms": 380,
+        "reflections": [
+          {
+            "window_ms": [
+              60,
+              82
+            ],
+            "delay_ms": 71,
+            "a_rms": 0.243,
+            "above_floor_db": 22.82,
+            "delay_span_ms": [
+              71,
+              72
+            ],
+            "a_span": [
+              0.124,
+              0.243
+            ]
+          },
+          {
+            "window_ms": [
+              140,
+              177
+            ],
+            "delay_ms": 156,
+            "a_rms": 0.321,
+            "above_floor_db": 25.23,
+            "delay_span_ms": [
+              156,
+              163
+            ],
+            "a_span": [
+              0.189,
+              0.352
+            ]
+          },
+          {
+            "window_ms": [
+              196,
+              226
+            ],
+            "delay_ms": 210,
+            "a_rms": 0.152,
+            "above_floor_db": 18.73,
+            "delay_span_ms": [
+              210,
+              211
+            ],
+            "a_span": [
+              0.107,
+              0.174
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "wav": "室外单面墙/clap2.wav",
+        "start_s": 3.094,
+        "end_s": 4.805,
+        "onset_s": 3.124,
+        "direct_peak_s": 3.127,
+        "pre_dbfs": -50.4,
+        "direct_rms_dbfs": -11.53,
+        "headroom_to_floor_db": 38.87,
+        "visible_range_db": 32.87,
+        "quiet_ms": 320,
+        "reflections": [
+          {
+            "window_ms": [
+              60,
+              82
+            ],
+            "delay_ms": 70,
+            "a_rms": 0.129,
+            "above_floor_db": 21.09,
+            "delay_span_ms": [
+              70,
+              72
+            ],
+            "a_span": [
+              0.068,
+              0.137
+            ]
+          },
+          {
+            "window_ms": [
+              140,
+              177
+            ],
+            "delay_ms": 161,
+            "a_rms": 0.241,
+            "above_floor_db": 26.52,
+            "delay_span_ms": [
+              156,
+              161
+            ],
+            "a_span": [
+              0.111,
+              0.241
+            ]
+          },
+          {
+            "window_ms": [
+              196,
+              226
+            ],
+            "delay_ms": 208,
+            "a_rms": 0.103,
+            "above_floor_db": 19.1,
+            "delay_span_ms": [
+              208,
+              210
+            ],
+            "a_span": [
+              0.061,
+              0.129
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "wav": "室外单面墙/clap3.wav",
+        "start_s": 4.875,
+        "end_s": 7.082,
+        "onset_s": 4.905,
+        "direct_peak_s": 4.908,
+        "pre_dbfs": -53.55,
+        "direct_rms_dbfs": -16.84,
+        "headroom_to_floor_db": 36.71,
+        "visible_range_db": 30.71,
+        "quiet_ms": 320,
+        "reflections": [
+          {
+            "window_ms": [
+              60,
+              82
+            ],
+            "delay_ms": 70,
+            "a_rms": 0.241,
+            "above_floor_db": 24.36,
+            "delay_span_ms": [
+              70,
+              72
+            ],
+            "a_span": [
+              0.134,
+              0.241
+            ]
+          },
+          {
+            "window_ms": [
+              140,
+              177
+            ],
+            "delay_ms": 155,
+            "a_rms": 0.244,
+            "above_floor_db": 24.46,
+            "delay_span_ms": [
+              155,
+              163
+            ],
+            "a_span": [
+              0.129,
+              0.275
+            ]
+          },
+          {
+            "window_ms": [
+              196,
+              226
+            ],
+            "delay_ms": 209,
+            "a_rms": 0.112,
+            "above_floor_db": 17.67,
+            "delay_span_ms": [
+              208,
+              211
+            ],
+            "a_span": [
+              0.064,
+              0.114
+            ]
+          }
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "ids": [
+          1,
+          2
+        ],
+        "envelope_r": 0.868
+      },
+      {
+        "ids": [
+          1,
+          3
+        ],
+        "envelope_r": 0.831
+      },
+      {
+        "ids": [
+          2,
+          3
+        ],
+        "envelope_r": 0.886
+      }
+    ]
+  },
+  {
+    "scene": "综合体南楼梯",
+    "source": "实践/综合体南楼梯拍手.m4a",
+    "sha256": "944f38004f2f47ab48175f64cf20845b07ff3795d286d0c1b2400b5233e6de1e",
+    "rate": 48000,
+    "channels": 2,
+    "frames": 598976,
+    "duration_s": 12.478666666666667,
+    "analysis_channel": "R",
+    "wav_format": "stereo float32 PCM, unity gain",
+    "qc": [
+      {
+        "peak_dbfs": 0.48,
+        "over_fs": 2,
+        "near_fs": 2,
+        "pre_dbfs": -57.69,
+        "post_dbfs": -63.75
+      },
+      {
+        "peak_dbfs": -0.69,
+        "over_fs": 0,
+        "near_fs": 0,
+        "pre_dbfs": -57.07,
+        "post_dbfs": -63.47
+      }
+    ],
+    "clips": [
+      {
+        "id": 1,
+        "wav": "综合体南楼梯/clap1.wav",
+        "start_s": 1.37,
+        "end_s": 5.271,
+        "onset_s": 1.4,
+        "direct_peak_s": 1.415,
+        "pre_dbfs": -65.64,
+        "direct_rms_dbfs": -7.58,
+        "headroom_to_floor_db": 58.06,
+        "visible_range_db": 52.06,
+        "quiet_ms": 2840,
+        "reflections": [
+          {
+            "window_ms": [
+              29,
+              44
+            ],
+            "delay_ms": 34,
+            "a_rms": 0.15,
+            "above_floor_db": 41.6,
+            "delay_span_ms": [
+              34,
+              43
+            ],
+            "a_span": [
+              0.15,
+              0.255
+            ]
+          },
+          {
+            "window_ms": [
+              74,
+              94
+            ],
+            "delay_ms": 80,
+            "a_rms": 0.18,
+            "above_floor_db": 43.19,
+            "delay_span_ms": [
+              78,
+              86
+            ],
+            "a_span": [
+              0.152,
+              0.2
+            ]
+          },
+          {
+            "window_ms": [
+              100,
+              124
+            ],
+            "delay_ms": 116,
+            "a_rms": 0.139,
+            "above_floor_db": 40.92,
+            "delay_span_ms": [
+              113,
+              116
+            ],
+            "a_span": [
+              0.139,
+              0.174
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "wav": "综合体南楼梯/clap2.wav",
+        "start_s": 5.341,
+        "end_s": 8.809,
+        "onset_s": 5.371,
+        "direct_peak_s": 5.383,
+        "pre_dbfs": -60.58,
+        "direct_rms_dbfs": -14.62,
+        "headroom_to_floor_db": 45.96,
+        "visible_range_db": 39.96,
+        "quiet_ms": 1320,
+        "reflections": [
+          {
+            "window_ms": [
+              29,
+              44
+            ],
+            "delay_ms": 36,
+            "a_rms": 0.354,
+            "above_floor_db": 36.96,
+            "delay_span_ms": [
+              34,
+              36
+            ],
+            "a_span": [
+              0.273,
+              0.392
+            ]
+          },
+          {
+            "window_ms": [
+              74,
+              94
+            ],
+            "delay_ms": 81,
+            "a_rms": 0.274,
+            "above_floor_db": 34.71,
+            "delay_span_ms": [
+              79,
+              81
+            ],
+            "a_span": [
+              0.203,
+              0.278
+            ]
+          },
+          {
+            "window_ms": [
+              100,
+              124
+            ],
+            "delay_ms": 103,
+            "a_rms": 0.304,
+            "above_floor_db": 35.62,
+            "delay_span_ms": [
+              103,
+              115
+            ],
+            "a_span": [
+              0.219,
+              0.324
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "wav": "综合体南楼梯/clap3.wav",
+        "start_s": 8.879,
+        "end_s": 12.478,
+        "onset_s": 8.909,
+        "direct_peak_s": 8.913,
+        "pre_dbfs": -66.53,
+        "direct_rms_dbfs": -8.54,
+        "headroom_to_floor_db": 57.99,
+        "visible_range_db": 51.99,
+        "quiet_ms": 1980,
+        "reflections": [
+          {
+            "window_ms": [
+              29,
+              44
+            ],
+            "delay_ms": 29,
+            "a_rms": 0.241,
+            "above_floor_db": 45.64,
+            "delay_span_ms": [
+              27,
+              38
+            ],
+            "a_span": [
+              0.185,
+              0.284
+            ]
+          },
+          {
+            "window_ms": [
+              74,
+              94
+            ],
+            "delay_ms": 83,
+            "a_rms": 0.231,
+            "above_floor_db": 45.28,
+            "delay_span_ms": [
+              82,
+              83
+            ],
+            "a_span": [
+              0.183,
+              0.264
+            ]
+          },
+          {
+            "window_ms": [
+              100,
+              124
+            ],
+            "delay_ms": 103,
+            "a_rms": 0.239,
+            "above_floor_db": 45.56,
+            "delay_span_ms": [
+              103,
+              109
+            ],
+            "a_span": [
+              0.17,
+              0.268
+            ]
+          }
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "ids": [
+          1,
+          2
+        ],
+        "envelope_r": 0.402
+      },
+      {
+        "ids": [
+          1,
+          3
+        ],
+        "envelope_r": 0.366
+      },
+      {
+        "ids": [
+          2,
+          3
+        ],
+        "envelope_r": 0.822
+      }
+    ]
+  },
+  {
+    "scene": "走廊综合体",
+    "source": "实践/走廊综合体拍手.m4a",
+    "sha256": "fd96057cdbc3d3c815857664714d92d48d5b27636153d700221347077d2a223e",
+    "rate": 48000,
+    "channels": 2,
+    "frames": 439232,
+    "duration_s": 9.150666666666666,
+    "analysis_channel": "R",
+    "wav_format": "stereo float32 PCM, unity gain",
+    "qc": [
+      {
+        "peak_dbfs": 1.18,
+        "over_fs": 2,
+        "near_fs": 2,
+        "pre_dbfs": -53.92,
+        "post_dbfs": -58.87
+      },
+      {
+        "peak_dbfs": -0.78,
+        "over_fs": 0,
+        "near_fs": 0,
+        "pre_dbfs": -53.69,
+        "post_dbfs": -58.73
+      }
+    ],
+    "clips": [
+      {
+        "id": 1,
+        "wav": "走廊综合体/clap1.wav",
+        "start_s": 1.416,
+        "end_s": 3.77,
+        "onset_s": 1.446,
+        "direct_peak_s": 1.458,
+        "pre_dbfs": -55.03,
+        "direct_rms_dbfs": -10.38,
+        "headroom_to_floor_db": 44.65,
+        "visible_range_db": 38.65,
+        "quiet_ms": 360,
+        "reflections": [
+          {
+            "window_ms": [
+              11,
+              24
+            ],
+            "delay_ms": 23,
+            "a_rms": 0.383,
+            "above_floor_db": 36.32,
+            "delay_span_ms": [
+              16,
+              23
+            ],
+            "a_span": [
+              0.315,
+              0.384
+            ]
+          },
+          {
+            "window_ms": [
+              32,
+              46
+            ],
+            "delay_ms": 32,
+            "a_rms": 0.246,
+            "above_floor_db": 32.45,
+            "delay_span_ms": [
+              32,
+              40
+            ],
+            "a_span": [
+              0.202,
+              0.284
+            ]
+          },
+          {
+            "window_ms": [
+              46,
+              60
+            ],
+            "delay_ms": 52,
+            "a_rms": 0.159,
+            "above_floor_db": 28.67,
+            "delay_span_ms": [
+              44,
+              53
+            ],
+            "a_span": [
+              0.159,
+              0.207
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "wav": "走廊综合体/clap2.wav",
+        "start_s": 3.84,
+        "end_s": 6.096,
+        "onset_s": 3.87,
+        "direct_peak_s": 3.881,
+        "pre_dbfs": -54.48,
+        "direct_rms_dbfs": -8.6,
+        "headroom_to_floor_db": 45.87,
+        "visible_range_db": 39.87,
+        "quiet_ms": 460,
+        "reflections": [
+          {
+            "window_ms": [
+              11,
+              24
+            ],
+            "delay_ms": 18,
+            "a_rms": 0.08,
+            "above_floor_db": 23.98,
+            "delay_span_ms": [
+              16,
+              23
+            ],
+            "a_span": [
+              0.08,
+              0.122
+            ]
+          },
+          {
+            "window_ms": [
+              32,
+              46
+            ],
+            "delay_ms": 43,
+            "a_rms": 0.096,
+            "above_floor_db": 25.5,
+            "delay_span_ms": [
+              40,
+              43
+            ],
+            "a_span": [
+              0.096,
+              0.133
+            ]
+          },
+          {
+            "window_ms": [
+              46,
+              60
+            ],
+            "delay_ms": 51,
+            "a_rms": 0.089,
+            "above_floor_db": 24.87,
+            "delay_span_ms": [
+              49,
+              51
+            ],
+            "a_span": [
+              0.089,
+              0.102
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "wav": "走廊综合体/clap3.wav",
+        "start_s": 6.166,
+        "end_s": 9.15,
+        "onset_s": 6.196,
+        "direct_peak_s": 6.206,
+        "pre_dbfs": -58.46,
+        "direct_rms_dbfs": -12.16,
+        "headroom_to_floor_db": 46.3,
+        "visible_range_db": 40.3,
+        "quiet_ms": 320,
+        "reflections": [
+          {
+            "window_ms": [
+              11,
+              24
+            ],
+            "delay_ms": 16,
+            "a_rms": 0.395,
+            "above_floor_db": 38.23,
+            "delay_span_ms": [
+              15,
+              17
+            ],
+            "a_span": [
+              0.279,
+              0.395
+            ]
+          },
+          {
+            "window_ms": [
+              32,
+              46
+            ],
+            "delay_ms": 37,
+            "a_rms": 0.244,
+            "above_floor_db": 34.06,
+            "delay_span_ms": [
+              35,
+              37
+            ],
+            "a_span": [
+              0.216,
+              0.245
+            ]
+          },
+          {
+            "window_ms": [
+              46,
+              60
+            ],
+            "delay_ms": 52,
+            "a_rms": 0.158,
+            "above_floor_db": 30.25,
+            "delay_span_ms": [
+              46,
+              53
+            ],
+            "a_span": [
+              0.145,
+              0.186
+            ]
+          }
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "ids": [
+          1,
+          2
+        ],
+        "envelope_r": 0.866
+      },
+      {
+        "ids": [
+          1,
+          3
+        ],
+        "envelope_r": 0.953
+      },
+      {
+        "ids": [
+          2,
+          3
+        ],
+        "envelope_r": 0.914
+      }
+    ]
+  },
+  {
+    "scene": "阶梯教室406",
+    "source": "实践/阶梯教室406拍手.m4a",
+    "sha256": "f9680ec697e482e4f2fc992702d4c91cce9c6e908dd0b4ed072c8b59f93c35cc",
+    "rate": 48000,
+    "channels": 2,
+    "frames": 460800,
+    "duration_s": 9.6,
+    "analysis_channel": "L",
+    "wav_format": "stereo float32 PCM, unity gain",
+    "qc": [
+      {
+        "peak_dbfs": -7.85,
+        "over_fs": 0,
+        "near_fs": 0,
+        "pre_dbfs": -49.15,
+        "post_dbfs": -54.14
+      },
+      {
+        "peak_dbfs": -6.74,
+        "over_fs": 0,
+        "near_fs": 0,
+        "pre_dbfs": -49.12,
+        "post_dbfs": -54.67
+      }
+    ],
+    "clips": [
+      {
+        "id": 1,
+        "wav": "阶梯教室406/clap1.wav",
+        "start_s": 1.321,
+        "end_s": 4.573,
+        "onset_s": 1.351,
+        "direct_peak_s": 1.354,
+        "pre_dbfs": -50.53,
+        "direct_rms_dbfs": -12.98,
+        "headroom_to_floor_db": 37.55,
+        "visible_range_db": 31.55,
+        "quiet_ms": 380,
+        "reflections": [
+          {
+            "window_ms": [
+              44,
+              62
+            ],
+            "delay_ms": 57,
+            "a_rms": 0.338,
+            "above_floor_db": 28.14,
+            "delay_span_ms": [
+              51,
+              58
+            ],
+            "a_span": [
+              0.313,
+              0.443
+            ]
+          },
+          {
+            "window_ms": [
+              62,
+              78
+            ],
+            "delay_ms": 67,
+            "a_rms": 0.39,
+            "above_floor_db": 29.37,
+            "delay_span_ms": [
+              67,
+              78
+            ],
+            "a_span": [
+              0.39,
+              0.503
+            ]
+          },
+          {
+            "window_ms": [
+              110,
+              133
+            ],
+            "delay_ms": 119,
+            "a_rms": 0.425,
+            "above_floor_db": 30.13,
+            "delay_span_ms": [
+              119,
+              127
+            ],
+            "a_span": [
+              0.397,
+              0.491
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "wav": "阶梯教室406/clap2.wav",
+        "start_s": 4.643,
+        "end_s": 7.692,
+        "onset_s": 4.673,
+        "direct_peak_s": 4.675,
+        "pre_dbfs": -50.7,
+        "direct_rms_dbfs": -13.39,
+        "headroom_to_floor_db": 37.31,
+        "visible_range_db": 31.31,
+        "quiet_ms": 320,
+        "reflections": [
+          {
+            "window_ms": [
+              44,
+              62
+            ],
+            "delay_ms": 56,
+            "a_rms": 0.486,
+            "above_floor_db": 31.04,
+            "delay_span_ms": [
+              54,
+              62
+            ],
+            "a_span": [
+              0.377,
+              0.533
+            ]
+          },
+          {
+            "window_ms": [
+              62,
+              78
+            ],
+            "delay_ms": 71,
+            "a_rms": 0.455,
+            "above_floor_db": 30.46,
+            "delay_span_ms": [
+              69,
+              74
+            ],
+            "a_span": [
+              0.455,
+              0.566
+            ]
+          },
+          {
+            "window_ms": [
+              110,
+              133
+            ],
+            "delay_ms": 118,
+            "a_rms": 0.463,
+            "above_floor_db": 30.61,
+            "delay_span_ms": [
+              109,
+              118
+            ],
+            "a_span": [
+              0.447,
+              0.567
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "wav": "阶梯教室406/clap3.wav",
+        "start_s": 7.762,
+        "end_s": 9.6,
+        "onset_s": 7.792,
+        "direct_peak_s": 7.793,
+        "pre_dbfs": -55.45,
+        "direct_rms_dbfs": -19.77,
+        "headroom_to_floor_db": 35.68,
+        "visible_range_db": 29.68,
+        "quiet_ms": 420,
+        "reflections": [
+          {
+            "window_ms": [
+              44,
+              62
+            ],
+            "delay_ms": 52,
+            "a_rms": 0.663,
+            "above_floor_db": 32.12,
+            "delay_span_ms": [
+              48,
+              53
+            ],
+            "a_span": [
+              0.433,
+              0.889
+            ]
+          },
+          {
+            "window_ms": [
+              62,
+              78
+            ],
+            "delay_ms": 70,
+            "a_rms": 0.701,
+            "above_floor_db": 32.6,
+            "delay_span_ms": [
+              69,
+              77
+            ],
+            "a_span": [
+              0.551,
+              1.12
+            ]
+          },
+          {
+            "window_ms": [
+              110,
+              133
+            ],
+            "delay_ms": 127,
+            "a_rms": 0.651,
+            "above_floor_db": 31.95,
+            "delay_span_ms": [
+              110,
+              128
+            ],
+            "a_span": [
+              0.438,
+              0.878
+            ]
+          }
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "ids": [
+          1,
+          2
+        ],
+        "envelope_r": 0.974
+      },
+      {
+        "ids": [
+          1,
+          3
+        ],
+        "envelope_r": 0.971
+      },
+      {
+        "ids": [
+          2,
+          3
+        ],
+        "envelope_r": 0.986
+      }
+    ]
+  }
+]
