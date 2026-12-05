@@ -17,7 +17,7 @@ class PipelineTest(unittest.TestCase):
     def test_four_synthetic_routes(self):
         with tempfile.TemporaryDirectory() as directory:
             base=Path(directory)
-            cfg=json.loads((ROOT/"config.json").read_text(encoding="utf8"))
+            cfg=json.loads((ROOT/"config.legacy.json").read_text(encoding="utf8"))
             cfg["fs"]=8000
             rng=np.random.default_rng(100)
             x=rng.normal(0,.08,2800)

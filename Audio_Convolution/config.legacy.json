@@ -1,0 +1,61 @@
+{
+  "fs": 44100,
+  "speech": {
+    "file": "data/dry_speech/voice.wav",
+    "channel": 0
+  },
+  "scenes": [
+    {
+      "id": "classroom",
+      "label": "教室",
+      "file": "data/classroom/clap.wav",
+      "channel": 0,
+      "kind": "自采拍手近似 IR",
+      "method": "单次拍手，固定声源与麦克风",
+      "source": "本组采集，日期与位置待补",
+      "start_s": null,
+      "end_s": null,
+      "align": true,
+      "noise_s": 0.1
+    },
+    {
+      "id": "corridor",
+      "label": "楼道",
+      "file": "data/corridor/clap.wav",
+      "channel": 0,
+      "kind": "自采拍手近似 IR",
+      "method": "单次拍手，固定声源与麦克风",
+      "source": "本组采集，日期与位置待补",
+      "start_s": null,
+      "end_s": null,
+      "align": true,
+      "noise_s": 0.1
+    },
+    {
+      "id": "chapel",
+      "label": "圣奥尔本斯座堂圣母礼拜堂",
+      "file": "data/public_ir/stalbans_a_mono.wav",
+      "channel": 0,
+      "kind": "公开 IR",
+      "method": "10 s 对数正弦扫频，A 位，Neumann KM 140",
+      "source": "https://webfiles.york.ac.uk/OPENAIR/IRs/lady-chapel-st-albans-cathedral/mono/stalbans_a_mono.wav",
+      "start_s": null,
+      "end_s": null,
+      "align": false,
+      "noise_s": 0
+    },
+    {
+      "id": "tunnel",
+      "label": "Innocent 铁路隧道",
+      "file": "data/public_ir/middle_tunnel_1way_mono.wav",
+      "channel": 0,
+      "kind": "公开 IR",
+      "method": "中部单方向单声道版本；激励与测点细节待随附说明核对",
+      "source": "https://webfiles.york.ac.uk/OPENAIR/IRs/innocent-railway-tunnel/mono/middle_tunnel_1way_mono.wav",
+      "start_s": null,
+      "end_s": null,
+      "align": false,
+      "noise_s": 0
+    }
+  ]
+}

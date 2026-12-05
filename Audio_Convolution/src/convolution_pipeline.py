@@ -25,8 +25,9 @@ def plot_ir(h, fs, dest, label):
 def run(config_path, output):
     config=json.loads(config_path.read_text(encoding="utf-8-sig"))
     fs=config["fs"]
-    folder=output/datetime.now().strftime("%Y%m%d-%H%M%S-%f")
-    folder.mkdir(parents=True)
+    formal=config.get("formal",False)
+    folder=output if formal else output/datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+    folder.mkdir(parents=True,exist_ok=formal)
     records={}
     report=dict(fs=fs,inputs=records)
     def load(key,spec):
@@ -53,16 +54,26 @@ def run(config_path, output):
             continue
         label=spec["label"]+" · "+spec["kind"]
         # Equal energy kernels allow a shape-oriented comparison without calibrated levels.
+        if formal:
+            fade=round(.015*fs)
+            h[-fade:]*=.5+.5*np.cos(np.linspace(0,np.pi,fade))
         norm=float(np.linalg.norm(h))
         h=h/norm
         prepared[key]=(h,label)
         records[key]["ir_l2_before"]=norm
-        plot_ir(h,fs,folder/"waveform_plots"/(key+"_ir"),label)
+        if not formal:
+            plot_ir(h,fs,folder/"waveform_plots"/(key+"_ir"),label)
         if dry is None:
             continue
         wet=signal.fftconvolve(dry,h,mode="full")
         outputs[key]=wet
         records[key]["output_samples"]=len(wet)
+        if formal:
+            from scipy.io import wavfile
+            ir_dir=folder/"ir"
+            ir_dir.mkdir(exist_ok=True)
+            wavfile.write(ir_dir/(key+".wav"),fs,h)
+            continue
         x_start=max(0,int(np.argmax(abs(dry)))-2048)
         h_start=max(0,int(np.argmax(abs(h)))-1024)
         records[key]["verification_offsets"]={"speech":x_start,"ir":h_start}
@@ -74,7 +85,7 @@ def run(config_path, output):
         axes[1].set_xlabel("时间 / s")
         fig.suptitle(label+" · 播放增益前")
         save(fig,folder/"waveform_plots"/(key+"_output"))
-    if prepared:
+    if prepared and not formal:
         fig,axes=plt.subplots(len(prepared),1,figsize=(10,1.8*len(prepared)+1),
                               sharex=True,sharey=True,squeeze=False,constrained_layout=True)
         for ax,(h,label) in zip(axes[:,0],prepared.values()):
@@ -83,12 +94,17 @@ def run(config_path, output):
         axes[-1,0].set_xlabel("相同时间标尺 / s")
         save(fig,folder/"waveform_plots"/"available_ir")
     if outputs:
+        if formal and dry is not None and prepared:
+            from formal_figures import analyze
+            analyze(folder,config_path.parent,config,outputs,prepared,report)
         gain=min(1.,.95/max(np.max(abs(v)) for v in outputs.values()))
         report["common_playback_gain"]=gain
         audio=folder/"processed_audio"
-        audio.mkdir()
+        audio.mkdir(exist_ok=formal)
         for name,v in outputs.items():
             playback(audio/(name+".wav"),v,fs,gain)
+        report["playback"]={k:dict(samples=len(v),peak_before=float(max(abs(v))),
+                            peak_after_gain=float(max(abs(v)))*gain) for k,v in outputs.items()}
     (folder/"manifest.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf8")
     print(folder)
     for key,rec in records.items():
@@ -99,6 +115,8 @@ def run(config_path, output):
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config",type=Path,default=ROOT/"config.json")
-    parser.add_argument("--output",type=Path,default=ROOT/"results/runs")
+    parser.add_argument("--output",type=Path)
     args=parser.parse_args()
-    run(args.config.resolve(),args.output)
+    conf=args.config.resolve()
+    formal=json.loads(conf.read_text(encoding="utf-8-sig")).get("formal",False)
+    run(conf,args.output or ROOT/("results/formal_convolution" if formal else "results/runs"))

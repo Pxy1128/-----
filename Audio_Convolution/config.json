@@ -1,61 +1,63 @@
 {
-  "fs": 44100,
+  "fs": 48000,
+  "formal": true,
   "speech": {
     "file": "data/dry_speech/voice.wav",
     "channel": 0
   },
+  "speech_end_s": 3.2,
+  "pause_s": [
+    1.51,
+    1.57
+  ],
   "scenes": [
     {
-      "id": "classroom",
-      "label": "教室",
-      "file": "data/classroom/clap.wav",
+      "id": "wall",
+      "label": "室外单面墙",
+      "clap": 1,
       "channel": 0,
-      "kind": "自采拍手近似 IR",
-      "method": "单次拍手，固定声源与麦克风",
-      "source": "本组采集，日期与位置待补",
-      "start_s": null,
-      "end_s": null,
-      "align": true,
-      "noise_s": 0.1
+      "file": "results/field_claps/室外单面墙/clap1.wav",
+      "kind": "单次拍手近似 IR",
+      "noise_s": 0.02,
+      "start_s": 0.028,
+      "end_s": 0.53,
+      "align": false
     },
     {
       "id": "corridor",
-      "label": "楼道",
-      "file": "data/corridor/clap.wav",
-      "channel": 0,
-      "kind": "自采拍手近似 IR",
-      "method": "单次拍手，固定声源与麦克风",
-      "source": "本组采集，日期与位置待补",
-      "start_s": null,
-      "end_s": null,
-      "align": true,
-      "noise_s": 0.1
+      "label": "走廊综合体",
+      "clap": 3,
+      "channel": 1,
+      "file": "results/field_claps/走廊综合体/clap3.wav",
+      "kind": "单次拍手近似 IR",
+      "noise_s": 0.02,
+      "start_s": 0.028,
+      "end_s": 0.47,
+      "align": false
     },
     {
-      "id": "chapel",
-      "label": "圣奥尔本斯座堂圣母礼拜堂",
-      "file": "data/public_ir/stalbans_a_mono.wav",
+      "id": "elevator",
+      "label": "地下车库电梯间",
+      "clap": 2,
       "channel": 0,
-      "kind": "公开 IR",
-      "method": "10 s 对数正弦扫频，A 位，Neumann KM 140",
-      "source": "https://webfiles.york.ac.uk/OPENAIR/IRs/lady-chapel-st-albans-cathedral/mono/stalbans_a_mono.wav",
-      "start_s": null,
-      "end_s": null,
-      "align": false,
-      "noise_s": 0
+      "file": "results/field_claps/地下车库电梯间/clap2.wav",
+      "kind": "单次拍手近似 IR",
+      "noise_s": 0.02,
+      "start_s": 0.028,
+      "end_s": 1.43,
+      "align": false
     },
     {
-      "id": "tunnel",
-      "label": "Innocent 铁路隧道",
-      "file": "data/public_ir/middle_tunnel_1way_mono.wav",
+      "id": "classroom",
+      "label": "阶梯教室406",
+      "clap": 1,
       "channel": 0,
-      "kind": "公开 IR",
-      "method": "中部单方向单声道版本；激励与测点细节待随附说明核对",
-      "source": "https://webfiles.york.ac.uk/OPENAIR/IRs/innocent-railway-tunnel/mono/middle_tunnel_1way_mono.wav",
-      "start_s": null,
-      "end_s": null,
-      "align": false,
-      "noise_s": 0
+      "file": "results/field_claps/阶梯教室406/clap1.wav",
+      "kind": "单次拍手近似 IR",
+      "noise_s": 0.02,
+      "start_s": 0.028,
+      "end_s": 0.53,
+      "align": false
     }
   ]
 }

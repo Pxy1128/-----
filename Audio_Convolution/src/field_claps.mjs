@@ -32,7 +32,7 @@ function strongest(e,sep,k){
  return picked;
 }
 function explore(){
- for(const file of fs.readdirSync(raw).filter(f=>f.endsWith('.m4a'))){
+ for(const file of fs.readdirSync(raw).filter(f=>f.endsWith('拍手.m4a'))){
   const {x,rate}=read(path.join(raw,file)),e=energy(x[0],rate/1000);
   const pulses=strongest(e,1000,3).sort((a,b)=>a-b);
   console.log(file,pulses,'floor',fmt(db(med(e.slice(100,500)))),fmt(db(med(e.slice(-500,-100)))));
@@ -157,7 +157,7 @@ function drawScene(m,a,e,dir){
  });
 }
 if(!process.argv.includes('--explore')){
- const scenes=fs.readdirSync(raw).filter(f=>f.endsWith('.m4a')).map(scene);
+ const scenes=fs.readdirSync(raw).filter(f=>f.endsWith('拍手.m4a')).map(scene);
  fs.writeFileSync(path.join(out,'measurements.json'),JSON.stringify(scenes,null,2));
  const rows=['scene,id,onset_s,clip_start_s,clip_end_s,direct_rms_dbfs,ambient_dbfs,visible_range_db,quiet_ms'];
  for(const m of scenes)for(const c of m.clips)rows.push([m.scene,c.id,c.onset_s,c.start_s,c.end_s,c.direct_rms_dbfs,c.pre_dbfs,c.visible_range_db,c.quiet_ms].join(','));
