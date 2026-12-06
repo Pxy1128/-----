@@ -1,5 +1,14 @@
-# 声音卷积｜从一面墙到四个空间
-先看 **docs/01_理论讲解稿.md** 的第 2–4 节，再边听 results/theoretical_demo/B 的 input.wav 与 output.wav 边读 **docs/04_PPT逐页制作大纲.md**。正式汇报是同一句语音的四空间对照，当前可试听的是合成短音。
+# 声音卷积｜从 LTI 系统响应到真实语音的多空间卷积
+
+**当前状态（2026-12-05）**：六个空间 × 三次拍手的初步分析已完成；新干声已经通过质量审查；四个实测空间卷积、室外单墙理想双路径对照、句尾与频域分析、FFT/直接卷积数值验证均已完成。详细数据以 `results/formal_convolution/manifest.json` 为准。
+
+**阅读顺序（推荐）**：
+1. **[11 基于 LTI 的课程设计总报告](docs/11_基于LTI的实测空间语音卷积课程设计总报告.md)**：项目主线、核心理论、实验方法、真实结果和 PPT 重组建议。
+2. [08 干声质量审查](docs/08_干声质量审查.md) 与 [06 实测拍手初步分析](docs/06_实测拍手初步分析.md)：原始数据和质量证据。
+3. [09 正式语音卷积实验报告](docs/09_正式语音卷积实验报告.md)：量化结果与局限。
+4. [10 PPT 实验结果素材说明](docs/10_PPT实验结果素材说明.md)：真实图件和试听位置。
+
+旧版 `docs/01` 与 `docs/04` 仍保留此前“单墙详细推导”的教学方案，存在“干声待补”等过时措辞；**准备正式汇报时优先使用 11 和 10 的 LTI 实验主线**，不要混用旧页状态。理论模拟 `results/theoretical_demo/B` 的 150 ms 和实测单墙约 156 ms 也不是一项实验。
 
 ## 从项目根目录运行
 Python 3.10+，建议独立虚拟环境。需要中文字体（Windows 微软雅黑，或安装 Noto Sans CJK SC）。
@@ -13,13 +22,19 @@ python -m unittest discover -s tests -v
 ~~~
 单墙参数可改，例如 `python src/single_wall_demo.py --ld 2 --lr 5 --c 343 --a 0.5 --demo-delay 0.15 --fs 16000`。这会更新 theoretical_demo 下的结果，讲稿和 PPT 大纲内数字为默认设置。
 
-## 接入录音
-1. 按 docs/02_实验设计与数据要求.md 放入干声、教室与楼道单拍 WAV。默认路径见 config.json。公开 IR 可在可联网电脑运行 `python src/fetch_public_ir.py` 或从 docs/05 的直链保存原名。
-2. 核对声道、底噪窗与可选起止时间后，运行 `python src/convolution_pipeline.py`。自定义入口为 `python src/convolution_pipeline.py --config config.json --output results/runs`。
-3. 打开控制台打印的本轮目录。manifest.json 记录输入状态、来源、采样率、处理和验证参数。waveform_plots 放 IR 时域/频域图、可用 IR 总览、干湿波形；processed_audio 放共用增益的 WAV；verification 放有限片段的数值比较。目录随可用输入生成。合成回归测试只用临时文件。
-4. 图 1–8 在 assets/diagrams，图 9–10 在 assets/ppt_figures。文件名前两位对应图号。优先插 SVG，兼容性不足时用同名 PNG。所有图都可从源码修改后重画。
+## 正式实验复现
 
-## 当前验证与交付边界
-- A 的理论延迟 8.7464 ms，采样后 8.75 ms；B 为 150 ms 的课堂放大示范。两个实验均保存输入、反射、叠加输出、卷积输出、IR 图、波形和误差对照。
-- 种子固定的独立时频域测试，输出 1973 点，最大绝对差约 2.49e-14。以随包 JSON 为准。
-- 正式语音、两处拍手、现场照片、四场景听感及空间结论待补；两份公开 WAV 需从已定位条目获取。按 04 各页状态替换素材。
+在项目目录使用 Python 3.10+，安装 `requirements.txt` 与 FFmpeg：
+
+~~~powershell
+python src/review_voice.py
+python src/convolution_pipeline.py
+python -m unittest discover -s tests -v
+~~~
+
+当前 `config.json` 是四实测场景的**正式配置**，旧配置在 `config.legacy.json`。正式音频位于 `results/formal_convolution/processed_audio/`，核位于 `results/formal_convolution/ir/`，七张正式结果图位于 `results/formal_convolution/figures/`。原始录音保存在 `实践/`，请勿覆盖。
+
+## 注意边界
+
+实测拍手仅作为近似 IR，四组核各自单位二范数归一化。报告给出的晚段、频带差异是**这份输入及所选核的模拟输出**，不是跨场地校准的绝对声压或实际房间还原精度；缺少对应场地的真实语音接收“真值”。实验已经验证同一输入和核下直接卷积与补零 FFT 卷积的数值一致，但不等于验证实测响应的物理准确度。
+
