@@ -1,0 +1,363 @@
+{
+  "fs": 48000,
+  "inputs": {
+    "speech": {
+      "spec": {
+        "file": "data/dry_speech/voice.wav",
+        "channel": 0
+      },
+      "inspection": {
+        "file": "data/dry_speech/voice.wav",
+        "rate": 48000,
+        "channels": 1,
+        "selected_channel": 0,
+        "duration_s": 3.7946666666666666,
+        "peak": 0.45535439252853394,
+        "near_rail_samples": 0,
+        "digital_rail_samples": 0,
+        "dtype": "float32",
+        "dc_removed": 0.0,
+        "preroll_rms": null,
+        "start_s": 0.0,
+        "end_s": 3.7946666666666666,
+        "fs": 48000,
+        "samples": 182144
+      },
+      "status": "ready"
+    },
+    "wall": {
+      "spec": {
+        "id": "wall",
+        "label": "室外单面墙",
+        "clap": 1,
+        "channel": 0,
+        "file": "results/field_claps/室外单面墙/clap1.wav",
+        "kind": "单次拍手近似 IR",
+        "noise_s": 0.02,
+        "start_s": 0.028,
+        "end_s": 0.53,
+        "align": false
+      },
+      "inspection": {
+        "file": "results/field_claps/室外单面墙/clap1.wav",
+        "rate": 48000,
+        "channels": 2,
+        "selected_channel": 0,
+        "duration_s": 1.758,
+        "peak": 0.40794509649276733,
+        "near_rail_samples": 0,
+        "digital_rail_samples": 0,
+        "dtype": "float32",
+        "dc_removed": -0.0002567773974381756,
+        "preroll_rms": 0.0058141945189350164,
+        "start_s": 0.028,
+        "end_s": 0.53,
+        "fs": 48000,
+        "samples": 24096
+      },
+      "status": "ready",
+      "ir_l2_before": 3.0252896389839536,
+      "output_samples": 206239,
+      "verification": {
+        "speech_start": 20160,
+        "N": 4096,
+        "M": 24096,
+        "length": 28191,
+        "P": 28224,
+        "max_abs_error": 2.220446049250313e-16,
+        "passed": true
+      }
+    },
+    "corridor": {
+      "spec": {
+        "id": "corridor",
+        "label": "走廊综合体",
+        "clap": 3,
+        "channel": 1,
+        "file": "results/field_claps/走廊综合体/clap3.wav",
+        "kind": "单次拍手近似 IR",
+        "noise_s": 0.02,
+        "start_s": 0.028,
+        "end_s": 0.47,
+        "align": false
+      },
+      "inspection": {
+        "file": "results/field_claps/走廊综合体/clap3.wav",
+        "rate": 48000,
+        "channels": 2,
+        "selected_channel": 1,
+        "duration_s": 2.984,
+        "peak": 0.675506591796875,
+        "near_rail_samples": 0,
+        "digital_rail_samples": 0,
+        "dtype": "float32",
+        "dc_removed": -0.00011856718345863253,
+        "preroll_rms": 0.0025088372457769156,
+        "start_s": 0.028,
+        "end_s": 0.47,
+        "fs": 48000,
+        "samples": 21216
+      },
+      "status": "ready",
+      "ir_l2_before": 4.028005725146552,
+      "output_samples": 203359,
+      "verification": {
+        "speech_start": 20160,
+        "N": 4096,
+        "M": 21216,
+        "length": 25311,
+        "P": 25344,
+        "max_abs_error": 2.498001805406602e-16,
+        "passed": true
+      }
+    },
+    "elevator": {
+      "spec": {
+        "id": "elevator",
+        "label": "地下车库电梯间",
+        "clap": 2,
+        "channel": 0,
+        "file": "results/field_claps/地下车库电梯间/clap2.wav",
+        "kind": "单次拍手近似 IR",
+        "noise_s": 0.02,
+        "start_s": 0.028,
+        "end_s": 1.43,
+        "align": false
+      },
+      "inspection": {
+        "file": "results/field_claps/地下车库电梯间/clap2.wav",
+        "rate": 48000,
+        "channels": 2,
+        "selected_channel": 0,
+        "duration_s": 2.756,
+        "peak": 0.9466757774353027,
+        "near_rail_samples": 0,
+        "digital_rail_samples": 0,
+        "dtype": "float32",
+        "dc_removed": 1.7839845717541418e-05,
+        "preroll_rms": 0.0021856648062365796,
+        "start_s": 0.028,
+        "end_s": 1.43,
+        "fs": 48000,
+        "samples": 67296
+      },
+      "status": "ready",
+      "ir_l2_before": 8.979111610555252,
+      "output_samples": 249439,
+      "verification": {
+        "speech_start": 20160,
+        "N": 4096,
+        "M": 67296,
+        "length": 71391,
+        "P": 71442,
+        "max_abs_error": 3.3306690738754696e-16,
+        "passed": true
+      }
+    },
+    "classroom": {
+      "spec": {
+        "id": "classroom",
+        "label": "阶梯教室406",
+        "clap": 1,
+        "channel": 0,
+        "file": "results/field_claps/阶梯教室406/clap1.wav",
+        "kind": "单次拍手近似 IR",
+        "noise_s": 0.02,
+        "start_s": 0.028,
+        "end_s": 0.53,
+        "align": false
+      },
+      "inspection": {
+        "file": "results/field_claps/阶梯教室406/clap1.wav",
+        "rate": 48000,
+        "channels": 2,
+        "selected_channel": 0,
+        "duration_s": 3.252,
+        "peak": 0.3403224050998688,
+        "near_rail_samples": 0,
+        "digital_rail_samples": 0,
+        "dtype": "float32",
+        "dc_removed": 2.2346278696735075e-05,
+        "preroll_rms": 0.0036775728455176173,
+        "start_s": 0.028,
+        "end_s": 0.53,
+        "fs": 48000,
+        "samples": 24096
+      },
+      "status": "ready",
+      "ir_l2_before": 6.341025945489407,
+      "output_samples": 206239,
+      "verification": {
+        "speech_start": 20160,
+        "N": 4096,
+        "M": 24096,
+        "length": 28191,
+        "P": 28224,
+        "max_abs_error": 2.220446049250313e-16,
+        "passed": true
+      }
+    }
+  },
+  "metrics": {
+    "dry": {
+      "window_rms_db": [
+        -57.587107209976594,
+        -67.41036755995763,
+        -70.75356996039591,
+        -61.32769298482338
+      ],
+      "band_gain_db": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "late_relative_to_speech_db": -44.166099874534595
+    },
+    "wall": {
+      "window_rms_db": [
+        -34.33091160835823,
+        -34.478575436411305,
+        -39.099896297699814,
+        -33.84226087101609
+      ],
+      "band_gain_db": [
+        -0.8690075840101046,
+        5.694490101886407,
+        1.2828601416790804
+      ],
+      "late_relative_to_speech_db": -12.493386315076695,
+      "kernel_energy_after_150ms": 0.2308022522898722
+    },
+    "corridor": {
+      "window_rms_db": [
+        -34.35136431332248,
+        -41.1077022672747,
+        -48.81627425005625,
+        -34.893311753737834
+      ],
+      "band_gain_db": [
+        2.983969741848841,
+        6.53010782160116,
+        1.9019008693348138
+      ],
+      "late_relative_to_speech_db": -25.165891198958423,
+      "kernel_energy_after_150ms": 0.01362671945943846
+    },
+    "elevator": {
+      "window_rms_db": [
+        -25.226263228426777,
+        -27.06360106032335,
+        -29.397545184475437,
+        -25.4325381165728
+      ],
+      "band_gain_db": [
+        5.1595122642759685,
+        7.939465243006638,
+        5.677055818785092
+      ],
+      "late_relative_to_speech_db": -7.908890031114119,
+      "kernel_energy_after_150ms": 0.28334712813864427
+    },
+    "classroom": {
+      "window_rms_db": [
+        -25.563308376925807,
+        -32.15015999026019,
+        -40.90799000899973,
+        -26.22355270113298
+      ],
+      "band_gain_db": [
+        4.6957955312656265,
+        7.425515522588967,
+        2.574717822900724
+      ],
+      "late_relative_to_speech_db": -18.65236124494748,
+      "kernel_energy_after_150ms": 0.25689678834897006
+    },
+    "ideal": {
+      "window_rms_db": [
+        -39.68583687751024,
+        -48.89799183702847,
+        -69.67266658568109,
+        -37.550354028023094
+      ],
+      "band_gain_db": [
+        0.22710224849877628,
+        0.1695046848952172,
+        0.2560492037490741
+      ],
+      "late_relative_to_speech_db": -43.30790832234535
+    }
+  },
+  "speech_end_s": 3.2,
+  "pause_s": [
+    1.51,
+    1.57
+  ],
+  "tail_windows_ms": [
+    [
+      0,
+      100
+    ],
+    [
+      100,
+      200
+    ],
+    [
+      200,
+      400
+    ]
+  ],
+  "bands_hz": [
+    [
+      100,
+      500
+    ],
+    [
+      500,
+      2000
+    ],
+    [
+      2000,
+      6000
+    ]
+  ],
+  "ideal": {
+    "delay_samples": 7488,
+    "delay_ms": 156,
+    "coefficient": 0.244
+  },
+  "fade_end_ms": 15,
+  "common_playback_gain": 1.0,
+  "playback": {
+    "dry": {
+      "samples": 182144,
+      "peak_before": 0.45535439252853394,
+      "peak_after_gain": 0.45535439252853394
+    },
+    "wall": {
+      "samples": 206239,
+      "peak_before": 0.3784642690551553,
+      "peak_after_gain": 0.3784642690551553
+    },
+    "corridor": {
+      "samples": 203359,
+      "peak_before": 0.36686764358246676,
+      "peak_after_gain": 0.36686764358246676
+    },
+    "elevator": {
+      "samples": 249439,
+      "peak_before": 0.4889453844915,
+      "peak_after_gain": 0.4889453844915
+    },
+    "classroom": {
+      "samples": 206239,
+      "peak_before": 0.5498974276960111,
+      "peak_after_gain": 0.5498974276960111
+    },
+    "ideal": {
+      "samples": 189632,
+      "peak_before": 0.4554463882237906,
+      "peak_after_gain": 0.4554463882237906
+    }
+  }
+}
