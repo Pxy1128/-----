@@ -101,11 +101,7 @@ function scene(file){
  drawScene(m,x[c],env[c],dir);
  return m;
 }
-<<<<<<< HEAD
 
-=======
-
->>>>>>> fc6c4ea6f6283b0b2c720f21d634f49d376a9cd1
 const colors=['#176c81','#c65320','#6748a5'];
 function figure(file,title,width,height,render){
  let body='<rect width="100%" height="100%" fill="white"/>';
@@ -182,8 +178,4 @@ if(!process.argv.includes('--explore')){
  fs.writeFileSync(path.join(out,'clips_manifest.csv'),'\ufeff'+manifest.join('\n')+'\n');
 }
 fs.rmSync(cache,{recursive:true});
-<<<<<<< HEAD
 
-=======
-
->>>>>>> fc6c4ea6f6283b0b2c720f21d634f49d376a9cd1
